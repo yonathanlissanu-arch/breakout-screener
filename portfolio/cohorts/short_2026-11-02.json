@@ -99,7 +99,22 @@
       "vti_value": -8.84,
       "portfolio_return_pct": 12.21,
       "alpha": 21.44
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "BAR.BR": {
+          "current_price": 5.95,
+          "pnl_pct": 8.04,
+          "value": 10803.71
+        }
+      },
+      "portfolio_value": 10803.71,
+      "spy_value": -4.16,
+      "vti_value": -3.65,
+      "portfolio_return_pct": 8.04,
+      "alpha": 12.2
     }
   ],
-  "weeks_elapsed": 3
+  "weeks_elapsed": 4
 }

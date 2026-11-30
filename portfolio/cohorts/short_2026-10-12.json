@@ -303,7 +303,37 @@
       "vti_value": -10.05,
       "portfolio_return_pct": -20.74,
       "alpha": -10.37
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "FICO": {
+          "current_price": 708.57,
+          "pnl_pct": -7.16,
+          "value": 9284.39
+        },
+        "PLNT": {
+          "current_price": 58.48,
+          "pnl_pct": -37.89,
+          "value": 6210.8
+        },
+        "SLGN": {
+          "current_price": 42.63,
+          "pnl_pct": -22.25,
+          "value": 7774.59
+        },
+        "ROL": {
+          "current_price": 38.37,
+          "pnl_pct": -27.22,
+          "value": 7277.85
+        }
+      },
+      "portfolio_value": 30547.63,
+      "spy_value": -5.37,
+      "vti_value": -4.92,
+      "portfolio_return_pct": -23.63,
+      "alpha": -18.26
     }
   ],
-  "weeks_elapsed": 6
+  "weeks_elapsed": 7
 }

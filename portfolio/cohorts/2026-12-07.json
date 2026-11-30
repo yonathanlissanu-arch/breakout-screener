@@ -1,0 +1,99 @@
+{
+  "cohort_id": "2026-12-07",
+  "direction": "long",
+  "scan_date": "2026-11-30",
+  "entry_week": "2026-12-07",
+  "source_csv": "results/breakout_scan_20261130_0321.csv",
+  "positions": [
+    {
+      "ticker": "TXNM",
+      "name": "TXNM Energy",
+      "indices": "S&P MidCap 400",
+      "entry_price": 58.99,
+      "shares": 169.5203,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-13",
+      "volume_ratio": 2.15,
+      "rsi14": 62.4,
+      "extension_pct": 0.27,
+      "score": 0.3596
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "indices": "S&P 500",
+      "entry_price": 127.24,
+      "shares": 78.5916,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-18",
+      "volume_ratio": 2.02,
+      "rsi14": 70.9,
+      "extension_pct": 4.09,
+      "score": 0.2447
+    },
+    {
+      "ticker": "LIVN",
+      "name": "LivaNova",
+      "indices": "S&P MidCap 400",
+      "entry_price": 95.08,
+      "shares": 105.1746,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-18",
+      "volume_ratio": 1.88,
+      "rsi14": 66.1,
+      "extension_pct": 0.94,
+      "score": 0.2298
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "indices": "S&P 500",
+      "entry_price": 172.86,
+      "shares": 57.8503,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-16",
+      "volume_ratio": 1.62,
+      "rsi14": 66.3,
+      "extension_pct": 1.6,
+      "score": 0.217
+    }
+  ],
+  "spy_entry": 728.3200073242188,
+  "vti_entry": 359.3999938964844,
+  "total_notional": 40000.0,
+  "hold_weeks": 52,
+  "status": "active",
+  "snapshots": [
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "TXNM": {
+          "current_price": 58.99,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "DIS": {
+          "current_price": 127.24,
+          "pnl_pct": -0.0,
+          "value": 10000.0
+        },
+        "LIVN": {
+          "current_price": 95.08,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "PG": {
+          "current_price": 172.86,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        }
+      },
+      "portfolio_value": 40000.0,
+      "spy_value": 0.0,
+      "vti_value": 0.0,
+      "portfolio_return_pct": 0.0,
+      "alpha": 0.0
+    }
+  ],
+  "weeks_elapsed": -1
+}

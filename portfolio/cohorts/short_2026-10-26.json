@@ -114,7 +114,22 @@
       "vti_value": -9.1,
       "portfolio_return_pct": -18.55,
       "alpha": -8.93
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "GPK": {
+          "current_price": 11.9,
+          "pnl_pct": -38.86,
+          "value": 6114.35
+        }
+      },
+      "portfolio_value": 6114.35,
+      "spy_value": -4.58,
+      "vti_value": -3.92,
+      "portfolio_return_pct": -38.86,
+      "alpha": -34.28
     }
   ],
-  "weeks_elapsed": 4
+  "weeks_elapsed": 5
 }

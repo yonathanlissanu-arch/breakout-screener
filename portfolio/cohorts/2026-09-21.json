@@ -615,7 +615,57 @@
       "vti_value": -9.43,
       "portfolio_return_pct": -9.68,
       "alpha": -0.24
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "HALO": {
+          "current_price": 94.8,
+          "pnl_pct": -15.7,
+          "value": 8430.41
+        },
+        "ROIV": {
+          "current_price": 43.25,
+          "pnl_pct": 8.75,
+          "value": 10875.03
+        },
+        "RVTY": {
+          "current_price": 151.27,
+          "pnl_pct": 5.45,
+          "value": 10545.14
+        },
+        "CRWD": {
+          "current_price": 217.2,
+          "pnl_pct": -8.61,
+          "value": 9139.49
+        },
+        "ILMN": {
+          "current_price": 205.74,
+          "pnl_pct": -14.14,
+          "value": 8586.09
+        },
+        "OKTA": {
+          "current_price": 207.46,
+          "pnl_pct": 13.76,
+          "value": 11375.77
+        },
+        "CRBG": {
+          "current_price": 35.42,
+          "pnl_pct": 1.75,
+          "value": 10175.24
+        },
+        "HPE": {
+          "current_price": 42.76,
+          "pnl_pct": -29.62,
+          "value": 7037.52
+        }
+      },
+      "portfolio_value": 76164.7,
+      "spy_value": -4.38,
+      "vti_value": -4.27,
+      "portfolio_return_pct": -4.79,
+      "alpha": -0.41
     }
   ],
-  "weeks_elapsed": 9
+  "weeks_elapsed": 10
 }

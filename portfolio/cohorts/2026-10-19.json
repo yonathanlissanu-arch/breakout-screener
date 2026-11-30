@@ -273,7 +273,37 @@
       "vti_value": -10.98,
       "portfolio_return_pct": -14.81,
       "alpha": -3.41
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "HAE": {
+          "current_price": 120.88,
+          "pnl_pct": 1.85,
+          "value": 10184.51
+        },
+        "RGA": {
+          "current_price": 279.48,
+          "pnl_pct": 9.18,
+          "value": 10918.04
+        },
+        "MSM": {
+          "current_price": 109.79,
+          "pnl_pct": -15.23,
+          "value": 8477.34
+        },
+        "HPE": {
+          "current_price": 42.76,
+          "pnl_pct": -41.79,
+          "value": 5820.85
+        }
+      },
+      "portfolio_value": 35400.75,
+      "spy_value": -6.45,
+      "vti_value": -5.9,
+      "portfolio_return_pct": -11.5,
+      "alpha": -5.05
     }
   ],
-  "weeks_elapsed": 5
+  "weeks_elapsed": 6
 }

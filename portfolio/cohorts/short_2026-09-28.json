@@ -449,7 +449,47 @@
       "vti_value": -10.47,
       "portfolio_return_pct": -12.12,
       "alpha": -1.55
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "MZTI": {
+          "current_price": 114.53,
+          "pnl_pct": -13.99,
+          "value": 8600.58
+        },
+        "PLNT": {
+          "current_price": 58.48,
+          "pnl_pct": -37.02,
+          "value": 6298.03
+        },
+        "WING": {
+          "current_price": 156.75,
+          "pnl_pct": -58.22,
+          "value": 4177.85
+        },
+        "OLED": {
+          "current_price": 86.54,
+          "pnl_pct": -11.82,
+          "value": 8817.68
+        },
+        "DECK": {
+          "current_price": 86.94,
+          "pnl_pct": -10.51,
+          "value": 8948.77
+        },
+        "WHR": {
+          "current_price": 26.71,
+          "pnl_pct": 15.77,
+          "value": 11576.79
+        }
+      },
+      "portfolio_value": 48419.7,
+      "spy_value": -5.58,
+      "vti_value": -5.36,
+      "portfolio_return_pct": -19.3,
+      "alpha": -13.72
     }
   ],
-  "weeks_elapsed": 8
+  "weeks_elapsed": 9
 }

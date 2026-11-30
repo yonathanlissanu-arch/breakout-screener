@@ -1,0 +1,45 @@
+{
+  "cohort_id": "2026-12-07",
+  "direction": "short",
+  "scan_date": "2026-11-30",
+  "entry_week": "2026-12-07",
+  "source_csv": "results/breakdown_scan_20261130_0321.csv",
+  "positions": [
+    {
+      "ticker": "BPOST.BR",
+      "name": "Bpost",
+      "indices": "BEL 20",
+      "entry_price": 0.8,
+      "shares": 12500.0,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-16",
+      "volume_ratio": 2.74,
+      "rsi14": 39.2,
+      "extension_pct": 3.14,
+      "score": 0.2518
+    }
+  ],
+  "spy_entry": 728.3200073242188,
+  "vti_entry": 359.3999938964844,
+  "total_notional": 10000.0,
+  "hold_weeks": 52,
+  "status": "active",
+  "snapshots": [
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "BPOST.BR": {
+          "current_price": 0.8,
+          "pnl_pct": -0.12,
+          "value": 9987.5
+        }
+      },
+      "portfolio_value": 9987.5,
+      "spy_value": 0.0,
+      "vti_value": 0.0,
+      "portfolio_return_pct": -0.12,
+      "alpha": -0.12
+    }
+  ],
+  "weeks_elapsed": -1
+}

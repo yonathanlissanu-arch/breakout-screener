@@ -249,7 +249,22 @@
       "vti_value": -9.91,
       "portfolio_return_pct": 22.32,
       "alpha": 32.22
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "APTV": {
+          "current_price": 38.09,
+          "pnl_pct": 16.25,
+          "value": 11624.89
+        }
+      },
+      "portfolio_value": 11624.89,
+      "spy_value": -4.87,
+      "vti_value": -4.78,
+      "portfolio_return_pct": 16.25,
+      "alpha": 21.12
     }
   ],
-  "weeks_elapsed": 11
+  "weeks_elapsed": 12
 }

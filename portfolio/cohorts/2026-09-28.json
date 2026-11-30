@@ -681,7 +681,67 @@
       "vti_value": -10.47,
       "portfolio_return_pct": -7.5,
       "alpha": 3.07
+    },
+    {
+      "date": "2026-11-30",
+      "positions": {
+        "OBEL.BR": {
+          "current_price": 22.4,
+          "pnl_pct": 0.45,
+          "value": 10044.84
+        },
+        "HALO": {
+          "current_price": 94.8,
+          "pnl_pct": -16.77,
+          "value": 8323.09
+        },
+        "SLAB": {
+          "current_price": 221.34,
+          "pnl_pct": 0.05,
+          "value": 10004.52
+        },
+        "ALSYDB.CO": {
+          "current_price": 712.5,
+          "pnl_pct": -1.18,
+          "value": 9882.11
+        },
+        "CRWD": {
+          "current_price": 217.2,
+          "pnl_pct": -13.85,
+          "value": 8614.6
+        },
+        "RVTY": {
+          "current_price": 151.27,
+          "pnl_pct": 0.11,
+          "value": 10010.59
+        },
+        "AMD": {
+          "current_price": 424.54,
+          "pnl_pct": -32.68,
+          "value": 6732.0
+        },
+        "TMO": {
+          "current_price": 683.04,
+          "pnl_pct": 1.19,
+          "value": 10119.11
+        },
+        "OKTA": {
+          "current_price": 207.46,
+          "pnl_pct": 6.29,
+          "value": 10628.62
+        },
+        "CRBG": {
+          "current_price": 35.42,
+          "pnl_pct": 1.58,
+          "value": 10157.73
+        }
+      },
+      "portfolio_value": 94517.21,
+      "spy_value": -5.58,
+      "vti_value": -5.36,
+      "portfolio_return_pct": -5.48,
+      "alpha": 0.1
     }
   ],
-  "weeks_elapsed": 8
+  "weeks_elapsed": 9
 }
