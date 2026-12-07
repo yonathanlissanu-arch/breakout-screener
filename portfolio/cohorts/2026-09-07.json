@@ -1101,7 +1101,67 @@
       "vti_value": -4.78,
       "portfolio_return_pct": -1.19,
       "alpha": 3.68
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "OKTA": {
+          "current_price": 228.41,
+          "pnl_pct": 37.22,
+          "value": 13721.62
+        },
+        "CRWD": {
+          "current_price": 267.31,
+          "pnl_pct": 17.69,
+          "value": 11769.03
+        },
+        "NDSN": {
+          "current_price": 336.23,
+          "pnl_pct": 4.02,
+          "value": 10401.55
+        },
+        "MRK": {
+          "current_price": 144.56,
+          "pnl_pct": -2.25,
+          "value": 9775.49
+        },
+        "SJM": {
+          "current_price": 136.16,
+          "pnl_pct": 2.38,
+          "value": 10238.36
+        },
+        "HAE": {
+          "current_price": 127.74,
+          "pnl_pct": 24.87,
+          "value": 12486.8
+        },
+        "FCX": {
+          "current_price": 54.06,
+          "pnl_pct": -28.53,
+          "value": 7147.01
+        },
+        "TRGP": {
+          "current_price": 312.09,
+          "pnl_pct": 8.21,
+          "value": 10821.43
+        },
+        "JYSK.CO": {
+          "current_price": 1079.0,
+          "pnl_pct": -1.55,
+          "value": 9844.89
+        },
+        "ILMN": {
+          "current_price": 210.75,
+          "pnl_pct": -1.37,
+          "value": 9863.34
+        }
+      },
+      "portfolio_value": 106069.53,
+      "spy_value": -4.9,
+      "vti_value": -4.65,
+      "portfolio_return_pct": 6.07,
+      "alpha": 10.97
     }
   ],
-  "weeks_elapsed": 12
+  "weeks_elapsed": 13
 }

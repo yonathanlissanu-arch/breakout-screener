@@ -175,7 +175,32 @@
       "vti_value": -3.28,
       "portfolio_return_pct": -0.79,
       "alpha": 2.84
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "LII": {
+          "current_price": 368.14,
+          "pnl_pct": -6.99,
+          "value": 9300.74
+        },
+        "GGG": {
+          "current_price": 72.85,
+          "pnl_pct": -8.02,
+          "value": 9197.81
+        },
+        "STWD": {
+          "current_price": 11.1,
+          "pnl_pct": 9.02,
+          "value": 10901.64
+        }
+      },
+      "portfolio_value": 29400.19,
+      "spy_value": -3.66,
+      "vti_value": -3.14,
+      "portfolio_return_pct": -2.0,
+      "alpha": 1.66
     }
   ],
-  "weeks_elapsed": 3
+  "weeks_elapsed": 4
 }

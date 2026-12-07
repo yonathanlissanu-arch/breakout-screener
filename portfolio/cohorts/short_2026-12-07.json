@@ -39,7 +39,22 @@
       "vti_value": 0.0,
       "portfolio_return_pct": -0.12,
       "alpha": -0.12
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "BPOST.BR": {
+          "current_price": 0.81,
+          "pnl_pct": -1.25,
+          "value": 9875.0
+        }
+      },
+      "portfolio_value": 9875.0,
+      "spy_value": -0.03,
+      "vti_value": 0.14,
+      "portfolio_return_pct": -1.25,
+      "alpha": -1.22
     }
   ],
-  "weeks_elapsed": -1
+  "weeks_elapsed": 0
 }

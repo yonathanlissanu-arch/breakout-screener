@@ -77,7 +77,27 @@
       "vti_value": 5.7,
       "portfolio_return_pct": -2.79,
       "alpha": -8.37
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "AGFB.BR": {
+          "current_price": 0.32,
+          "pnl_pct": 3.94,
+          "value": 10393.94
+        },
+        "FIS": {
+          "current_price": 26.39,
+          "pnl_pct": -2.17,
+          "value": 9783.2
+        }
+      },
+      "portfolio_value": 20177.14,
+      "spy_value": 5.55,
+      "vti_value": 5.85,
+      "portfolio_return_pct": 0.89,
+      "alpha": -4.66
     }
   ],
-  "weeks_elapsed": 0
+  "weeks_elapsed": 1
 }

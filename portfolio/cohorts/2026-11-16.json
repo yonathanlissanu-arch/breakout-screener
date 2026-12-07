@@ -381,7 +381,67 @@
       "vti_value": -0.7,
       "portfolio_return_pct": 3.9,
       "alpha": 4.85
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "RRC": {
+          "current_price": 49.1,
+          "pnl_pct": 0.78,
+          "value": 10078.0
+        },
+        "GKOS": {
+          "current_price": 266.37,
+          "pnl_pct": 18.7,
+          "value": 11869.79
+        },
+        "CART": {
+          "current_price": 56.23,
+          "pnl_pct": -3.25,
+          "value": 9674.81
+        },
+        "THC": {
+          "current_price": 281.2,
+          "pnl_pct": -0.75,
+          "value": 9924.82
+        },
+        "AIZ": {
+          "current_price": 315.97,
+          "pnl_pct": 2.92,
+          "value": 10292.18
+        },
+        "BDX": {
+          "current_price": 217.58,
+          "pnl_pct": 2.69,
+          "value": 10269.02
+        },
+        "BLK": {
+          "current_price": 1144.7,
+          "pnl_pct": -2.9,
+          "value": 9710.15
+        },
+        "EDP.LS": {
+          "current_price": 5.18,
+          "pnl_pct": 3.68,
+          "value": 10368.0
+        },
+        "KDP": {
+          "current_price": 35.16,
+          "pnl_pct": -4.01,
+          "value": 9598.69
+        },
+        "GMAB.CO": {
+          "current_price": 4174.0,
+          "pnl_pct": 18.34,
+          "value": 11834.42
+        }
+      },
+      "portfolio_value": 103619.88,
+      "spy_value": -0.98,
+      "vti_value": -0.56,
+      "portfolio_return_pct": 3.62,
+      "alpha": 4.6
     }
   ],
-  "weeks_elapsed": 2
+  "weeks_elapsed": 3
 }

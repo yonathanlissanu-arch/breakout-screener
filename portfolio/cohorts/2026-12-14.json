@@ -1,0 +1,117 @@
+{
+  "cohort_id": "2026-12-14",
+  "direction": "long",
+  "scan_date": "2026-12-07",
+  "entry_week": "2026-12-14",
+  "source_csv": "results/breakout_scan_20261207_0316.csv",
+  "positions": [
+    {
+      "ticker": "ELAN",
+      "name": "Elanco",
+      "indices": "S&P MidCap 400",
+      "entry_price": 27.61,
+      "shares": 362.1876,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-03",
+      "volume_ratio": 1.65,
+      "rsi14": 67.0,
+      "extension_pct": 2.87,
+      "score": 0.3969
+    },
+    {
+      "ticker": "SON.LS",
+      "name": "Sonae",
+      "indices": "PSI 20",
+      "entry_price": 2.39,
+      "shares": 4184.1004,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-30",
+      "volume_ratio": 3.6,
+      "rsi14": 64.5,
+      "extension_pct": 2.58,
+      "score": 0.3836
+    },
+    {
+      "ticker": "CPAY",
+      "name": "Corpay",
+      "indices": "S&P 500",
+      "entry_price": 465.63,
+      "shares": 21.4763,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-02",
+      "volume_ratio": 1.63,
+      "rsi14": 63.9,
+      "extension_pct": 0.74,
+      "score": 0.2991
+    },
+    {
+      "ticker": "DLTR",
+      "name": "Dollar Tree",
+      "indices": "S&P 500",
+      "entry_price": 152.82,
+      "shares": 65.4365,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-24",
+      "volume_ratio": 2.73,
+      "rsi14": 62.5,
+      "extension_pct": 1.87,
+      "score": 0.2752
+    },
+    {
+      "ticker": "A",
+      "name": "Agilent Technologies",
+      "indices": "S&P 500",
+      "entry_price": 184.37,
+      "shares": 54.2388,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-24",
+      "volume_ratio": 1.57,
+      "rsi14": 59.0,
+      "extension_pct": 1.59,
+      "score": 0.196
+    }
+  ],
+  "spy_entry": 728.0800170898438,
+  "vti_entry": 359.8999938964844,
+  "total_notional": 50000.0,
+  "hold_weeks": 52,
+  "status": "active",
+  "snapshots": [
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "ELAN": {
+          "current_price": 27.61,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "SON.LS": {
+          "current_price": 2.39,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "CPAY": {
+          "current_price": 465.63,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "DLTR": {
+          "current_price": 152.82,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "A": {
+          "current_price": 184.37,
+          "pnl_pct": -0.0,
+          "value": 10000.0
+        }
+      },
+      "portfolio_value": 50000.0,
+      "spy_value": 0.0,
+      "vti_value": 0.0,
+      "portfolio_return_pct": 0.0,
+      "alpha": 0.0
+    }
+  ],
+  "weeks_elapsed": -1
+}

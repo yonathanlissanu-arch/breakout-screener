@@ -1,0 +1,45 @@
+{
+  "cohort_id": "2026-12-14",
+  "direction": "short",
+  "scan_date": "2026-12-07",
+  "entry_week": "2026-12-14",
+  "source_csv": "results/breakdown_scan_20261207_0316.csv",
+  "positions": [
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "indices": "S&P 500",
+      "entry_price": 91.32,
+      "shares": 109.505,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-20",
+      "volume_ratio": 1.56,
+      "rsi14": 27.7,
+      "extension_pct": 16.12,
+      "score": 0.1734
+    }
+  ],
+  "spy_entry": 728.0800170898438,
+  "vti_entry": 359.8999938964844,
+  "total_notional": 10000.0,
+  "hold_weeks": 52,
+  "status": "active",
+  "snapshots": [
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "COIN": {
+          "current_price": 91.32,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        }
+      },
+      "portfolio_value": 10000.0,
+      "spy_value": 0.0,
+      "vti_value": 0.0,
+      "portfolio_return_pct": 0.0,
+      "alpha": 0.0
+    }
+  ],
+  "weeks_elapsed": -1
+}

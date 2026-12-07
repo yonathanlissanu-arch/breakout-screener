@@ -423,7 +423,37 @@
       "vti_value": -4.49,
       "portfolio_return_pct": -18.12,
       "alpha": -13.41
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "HPE": {
+          "current_price": 46.22,
+          "pnl_pct": -25.56,
+          "value": 7444.03
+        },
+        "ROIV": {
+          "current_price": 47.19,
+          "pnl_pct": 15.61,
+          "value": 11560.51
+        },
+        "DELL": {
+          "current_price": 355.17,
+          "pnl_pct": -37.39,
+          "value": 6260.82
+        },
+        "DE": {
+          "current_price": 670.16,
+          "pnl_pct": -0.83,
+          "value": 9917.42
+        }
+      },
+      "portfolio_value": 35182.78,
+      "spy_value": -4.74,
+      "vti_value": -4.36,
+      "portfolio_return_pct": -12.04,
+      "alpha": -7.3
     }
   ],
-  "weeks_elapsed": 11
+  "weeks_elapsed": 12
 }

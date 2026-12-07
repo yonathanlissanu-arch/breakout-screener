@@ -321,7 +321,67 @@
       "vti_value": -3.16,
       "portfolio_return_pct": -1.05,
       "alpha": 2.4
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "CPAY": {
+          "current_price": 465.63,
+          "pnl_pct": 0.74,
+          "value": 10073.77
+        },
+        "VRSN": {
+          "current_price": 337.42,
+          "pnl_pct": 7.8,
+          "value": 10779.5
+        },
+        "KDP": {
+          "current_price": 35.16,
+          "pnl_pct": -3.25,
+          "value": 9675.29
+        },
+        "THC": {
+          "current_price": 281.2,
+          "pnl_pct": -1.69,
+          "value": 9831.14
+        },
+        "AAPL": {
+          "current_price": 345.87,
+          "pnl_pct": -2.92,
+          "value": 9708.09
+        },
+        "MSCI": {
+          "current_price": 660.72,
+          "pnl_pct": 0.39,
+          "value": 10038.74
+        },
+        "BLK": {
+          "current_price": 1144.7,
+          "pnl_pct": -6.4,
+          "value": 9360.46
+        },
+        "EDP.LS": {
+          "current_price": 5.18,
+          "pnl_pct": 1.25,
+          "value": 10125.0
+        },
+        "WTRG": {
+          "current_price": 47.57,
+          "pnl_pct": 5.17,
+          "value": 10517.36
+        },
+        "CRBG": {
+          "current_price": 34.74,
+          "pnl_pct": -4.43,
+          "value": 9557.08
+        }
+      },
+      "portfolio_value": 99666.43,
+      "spy_value": -3.49,
+      "vti_value": -3.02,
+      "portfolio_return_pct": -0.33,
+      "alpha": 3.16
     }
   ],
-  "weeks_elapsed": 1
+  "weeks_elapsed": 2
 }

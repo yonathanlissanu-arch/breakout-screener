@@ -275,7 +275,32 @@
       "vti_value": -4.92,
       "portfolio_return_pct": -20.45,
       "alpha": -15.08
+    },
+    {
+      "date": "2026-12-07",
+      "positions": {
+        "ARW": {
+          "current_price": 180.63,
+          "pnl_pct": -25.36,
+          "value": 7463.74
+        },
+        "SLAB": {
+          "current_price": 222.04,
+          "pnl_pct": -0.32,
+          "value": 9967.68
+        },
+        "AMD": {
+          "current_price": 451.14,
+          "pnl_pct": -28.83,
+          "value": 7116.78
+        }
+      },
+      "portfolio_value": 24548.2,
+      "spy_value": -5.4,
+      "vti_value": -4.79,
+      "portfolio_return_pct": -18.17,
+      "alpha": -12.77
     }
   ],
-  "weeks_elapsed": 7
+  "weeks_elapsed": 8
 }
