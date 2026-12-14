@@ -150,7 +150,32 @@
       "vti_value": -3.02,
       "portfolio_return_pct": 6.47,
       "alpha": 9.96
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "FIS": {
+          "current_price": 22.91,
+          "pnl_pct": 22.44,
+          "value": 12244.41
+        },
+        "AGFB.BR": {
+          "current_price": 0.31,
+          "pnl_pct": 8.24,
+          "value": 10823.53
+        },
+        "APTV": {
+          "current_price": 36.34,
+          "pnl_pct": 6.22,
+          "value": 10621.94
+        }
+      },
+      "portfolio_value": 33689.88,
+      "spy_value": -6.51,
+      "vti_value": -6.12,
+      "portfolio_return_pct": 12.3,
+      "alpha": 18.81
     }
   ],
-  "weeks_elapsed": 2
+  "weeks_elapsed": 3
 }

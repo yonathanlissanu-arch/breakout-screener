@@ -369,7 +369,47 @@
       "vti_value": -3.51,
       "portfolio_return_pct": -0.97,
       "alpha": 3.23
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "MEDP": {
+          "current_price": 600.01,
+          "pnl_pct": -10.34,
+          "value": 8966.08
+        },
+        "QLYS": {
+          "current_price": 232.44,
+          "pnl_pct": 7.26,
+          "value": 10726.35
+        },
+        "SON.LS": {
+          "current_price": 2.39,
+          "pnl_pct": 11.68,
+          "value": 11168.22
+        },
+        "RNR": {
+          "current_price": 319.36,
+          "pnl_pct": -9.43,
+          "value": 9057.29
+        },
+        "RGA": {
+          "current_price": 242.23,
+          "pnl_pct": -8.23,
+          "value": 9177.46
+        },
+        "HALO": {
+          "current_price": 100.24,
+          "pnl_pct": -20.21,
+          "value": 7978.99
+        }
+      },
+      "portfolio_value": 57074.39,
+      "spy_value": -7.2,
+      "vti_value": -6.6,
+      "portfolio_return_pct": -4.88,
+      "alpha": 2.32
     }
   ],
-  "weeks_elapsed": 5
+  "weeks_elapsed": 6
 }

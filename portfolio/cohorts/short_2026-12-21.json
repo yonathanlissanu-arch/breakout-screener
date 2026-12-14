@@ -1,0 +1,81 @@
+{
+  "cohort_id": "2026-12-21",
+  "direction": "short",
+  "scan_date": "2026-12-14",
+  "entry_week": "2026-12-21",
+  "source_csv": "results/breakdown_scan_20261214_1001.csv",
+  "positions": [
+    {
+      "ticker": "COIN",
+      "name": "Coinbase",
+      "indices": "S&P 500",
+      "entry_price": 97.53,
+      "shares": 102.5326,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-03",
+      "volume_ratio": 2.99,
+      "rsi14": 37.0,
+      "extension_pct": 4.35,
+      "score": 0.2902
+    },
+    {
+      "ticker": "ARE",
+      "name": "Alexandria Real Estate Equities",
+      "indices": "S&P 500",
+      "entry_price": 37.63,
+      "shares": 265.7454,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-07",
+      "volume_ratio": 1.92,
+      "rsi14": 35.0,
+      "extension_pct": 4.24,
+      "score": 0.269
+    },
+    {
+      "ticker": "WHR",
+      "name": "Whirlpool Corporation",
+      "indices": "S&P MidCap 400",
+      "entry_price": 20.8,
+      "shares": 480.7692,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-04",
+      "volume_ratio": 1.71,
+      "rsi14": 29.8,
+      "extension_pct": 15.89,
+      "score": 0.2124
+    }
+  ],
+  "spy_entry": 705.2899780273438,
+  "vti_entry": 348.3800048828125,
+  "total_notional": 30000.0,
+  "hold_weeks": 52,
+  "status": "active",
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "COIN": {
+          "current_price": 97.53,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "ARE": {
+          "current_price": 37.63,
+          "pnl_pct": -0.0,
+          "value": 10000.0
+        },
+        "WHR": {
+          "current_price": 20.8,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        }
+      },
+      "portfolio_value": 30000.0,
+      "spy_value": 0.0,
+      "vti_value": 0.0,
+      "portfolio_return_pct": 0.0,
+      "alpha": 0.0
+    }
+  ],
+  "weeks_elapsed": -1
+}

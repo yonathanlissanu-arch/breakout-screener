@@ -97,7 +97,27 @@
       "vti_value": 5.85,
       "portfolio_return_pct": -0.29,
       "alpha": -5.84
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "ISS.CO": {
+          "current_price": 315.2,
+          "pnl_pct": 1.29,
+          "value": 10128.54
+        },
+        "AFG": {
+          "current_price": 146.17,
+          "pnl_pct": -7.48,
+          "value": 9251.85
+        }
+      },
+      "portfolio_value": 19380.39,
+      "spy_value": 2.24,
+      "vti_value": 2.46,
+      "portfolio_return_pct": -3.1,
+      "alpha": -5.34
     }
   ],
-  "weeks_elapsed": 1
+  "weeks_elapsed": 2
 }

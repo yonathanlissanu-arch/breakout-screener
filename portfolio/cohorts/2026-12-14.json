@@ -111,7 +111,42 @@
       "vti_value": 0.0,
       "portfolio_return_pct": 0.0,
       "alpha": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "ELAN": {
+          "current_price": 28.11,
+          "pnl_pct": 1.81,
+          "value": 10181.09
+        },
+        "SON.LS": {
+          "current_price": 2.39,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "CPAY": {
+          "current_price": 436.07,
+          "pnl_pct": -6.35,
+          "value": 9365.16
+        },
+        "DLTR": {
+          "current_price": 147.88,
+          "pnl_pct": -3.23,
+          "value": 9676.74
+        },
+        "A": {
+          "current_price": 176.13,
+          "pnl_pct": -4.47,
+          "value": 9553.07
+        }
+      },
+      "portfolio_value": 48776.07,
+      "spy_value": -3.13,
+      "vti_value": -3.2,
+      "portfolio_return_pct": -2.45,
+      "alpha": 0.68
     }
   ],
-  "weeks_elapsed": -1
+  "weeks_elapsed": 0
 }

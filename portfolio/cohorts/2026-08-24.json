@@ -1013,7 +1013,57 @@
       "vti_value": -4.77,
       "portfolio_return_pct": -1.28,
       "alpha": 3.52
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "FCX": {
+          "current_price": 51.04,
+          "pnl_pct": -33.42,
+          "value": 6657.97
+        },
+        "ILMN": {
+          "current_price": 198.65,
+          "pnl_pct": -9.46,
+          "value": 9054.24
+        },
+        "LLY": {
+          "current_price": 1374.86,
+          "pnl_pct": 9.52,
+          "value": 10951.57
+        },
+        "TRGP": {
+          "current_price": 290.82,
+          "pnl_pct": -2.77,
+          "value": 9723.17
+        },
+        "ABNB": {
+          "current_price": 189.61,
+          "pnl_pct": 1.23,
+          "value": 10123.33
+        },
+        "ARMK": {
+          "current_price": 58.65,
+          "pnl_pct": -1.87,
+          "value": 9812.62
+        },
+        "P": {
+          "current_price": 105.23,
+          "pnl_pct": -3.06,
+          "value": 9694.15
+        },
+        "MPC": {
+          "current_price": 347.71,
+          "pnl_pct": -3.61,
+          "value": 9639.33
+        }
+      },
+      "portfolio_value": 75656.38,
+      "spy_value": -7.78,
+      "vti_value": -7.82,
+      "portfolio_return_pct": -5.43,
+      "alpha": 2.35
     }
   ],
-  "weeks_elapsed": 15
+  "weeks_elapsed": 16
 }

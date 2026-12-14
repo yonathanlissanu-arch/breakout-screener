@@ -123,7 +123,37 @@
       "vti_value": 0.14,
       "portfolio_return_pct": 1.91,
       "alpha": 1.94
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "TXNM": {
+          "current_price": 59.13,
+          "pnl_pct": 0.24,
+          "value": 10023.73
+        },
+        "DIS": {
+          "current_price": 131.7,
+          "pnl_pct": 3.51,
+          "value": 10350.52
+        },
+        "LIVN": {
+          "current_price": 98.61,
+          "pnl_pct": 3.71,
+          "value": 10371.27
+        },
+        "PG": {
+          "current_price": 173.06,
+          "pnl_pct": 0.12,
+          "value": 10011.57
+        }
+      },
+      "portfolio_value": 40757.09,
+      "spy_value": -3.16,
+      "vti_value": -3.07,
+      "portfolio_return_pct": 1.89,
+      "alpha": 5.05
     }
   ],
-  "weeks_elapsed": 0
+  "weeks_elapsed": 1
 }

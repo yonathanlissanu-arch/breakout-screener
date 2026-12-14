@@ -538,7 +538,52 @@
       "vti_value": -3.79,
       "portfolio_return_pct": -24.35,
       "alpha": -19.74
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "TMO": {
+          "current_price": 671.34,
+          "pnl_pct": -2.7,
+          "value": 9729.57
+        },
+        "VEEV": {
+          "current_price": 264.62,
+          "pnl_pct": -14.74,
+          "value": 8526.23
+        },
+        "HAE": {
+          "current_price": 125.48,
+          "pnl_pct": 6.09,
+          "value": 10608.73
+        },
+        "HALO": {
+          "current_price": 100.24,
+          "pnl_pct": -17.73,
+          "value": 8227.18
+        },
+        "RNR": {
+          "current_price": 319.36,
+          "pnl_pct": -9.03,
+          "value": 9097.02
+        },
+        "RGA": {
+          "current_price": 242.23,
+          "pnl_pct": -9.19,
+          "value": 9080.79
+        },
+        "EXPD": {
+          "current_price": 201.22,
+          "pnl_pct": 2.71,
+          "value": 10271.04
+        }
+      },
+      "portfolio_value": 65540.55,
+      "spy_value": -7.59,
+      "vti_value": -6.87,
+      "portfolio_return_pct": -27.18,
+      "alpha": -19.59
     }
   ],
-  "weeks_elapsed": 6
+  "weeks_elapsed": 7
 }

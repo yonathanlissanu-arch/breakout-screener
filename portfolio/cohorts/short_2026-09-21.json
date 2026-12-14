@@ -496,7 +496,42 @@
       "vti_value": -4.14,
       "portfolio_return_pct": -6.58,
       "alpha": -2.17
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "LULU": {
+          "current_price": 95.68,
+          "pnl_pct": 2.43,
+          "value": 10242.71
+        },
+        "DECK": {
+          "current_price": 75.66,
+          "pnl_pct": 3.53,
+          "value": 10353.18
+        },
+        "STZ": {
+          "current_price": 143.57,
+          "pnl_pct": -20.68,
+          "value": 7932.25
+        },
+        "LEN": {
+          "current_price": 75.91,
+          "pnl_pct": 0.68,
+          "value": 10068.04
+        },
+        "NKE": {
+          "current_price": 34.16,
+          "pnl_pct": 3.8,
+          "value": 10380.17
+        }
+      },
+      "portfolio_value": 48976.35,
+      "spy_value": -7.4,
+      "vti_value": -7.21,
+      "portfolio_return_pct": -2.05,
+      "alpha": 5.35
     }
   ],
-  "weeks_elapsed": 11
+  "weeks_elapsed": 12
 }

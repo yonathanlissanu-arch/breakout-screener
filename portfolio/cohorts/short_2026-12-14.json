@@ -39,7 +39,22 @@
       "vti_value": 0.0,
       "portfolio_return_pct": 0.0,
       "alpha": 0.0
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "COIN": {
+          "current_price": 97.53,
+          "pnl_pct": -6.8,
+          "value": 9319.97
+        }
+      },
+      "portfolio_value": 9319.97,
+      "spy_value": -3.13,
+      "vti_value": -3.2,
+      "portfolio_return_pct": -6.8,
+      "alpha": -3.67
     }
   ],
-  "weeks_elapsed": -1
+  "weeks_elapsed": 0
 }

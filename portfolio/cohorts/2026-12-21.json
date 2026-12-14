@@ -1,0 +1,207 @@
+{
+  "cohort_id": "2026-12-21",
+  "direction": "long",
+  "scan_date": "2026-12-14",
+  "entry_week": "2026-12-21",
+  "source_csv": "results/breakout_scan_20261214_1001.csv",
+  "positions": [
+    {
+      "ticker": "BIIB",
+      "name": "Biogen",
+      "indices": "S&P 500",
+      "entry_price": 301.84,
+      "shares": 33.1301,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-03",
+      "volume_ratio": 4.77,
+      "rsi14": 69.2,
+      "extension_pct": 12.16,
+      "score": 0.3911
+    },
+    {
+      "ticker": "SAIC",
+      "name": "Science Applications Intl Corp",
+      "indices": "S&P MidCap 400",
+      "entry_price": 159.94,
+      "shares": 62.5234,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-03",
+      "volume_ratio": 4.19,
+      "rsi14": 57.8,
+      "extension_pct": 4.6,
+      "score": 0.3748
+    },
+    {
+      "ticker": "SN",
+      "name": "SharkNinja",
+      "indices": "S&P 500",
+      "entry_price": 241.23,
+      "shares": 41.4542,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-01",
+      "volume_ratio": 13.39,
+      "rsi14": 55.0,
+      "extension_pct": 1.79,
+      "score": 0.3718
+    },
+    {
+      "ticker": "SLAB",
+      "name": "Silicon Labs",
+      "indices": "S&P MidCap 400",
+      "entry_price": 224.76,
+      "shares": 44.4919,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-01",
+      "volume_ratio": 1.78,
+      "rsi14": 67.4,
+      "extension_pct": 0.88,
+      "score": 0.3157
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "indices": "S&P 500",
+      "entry_price": 439.82,
+      "shares": 22.7366,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-03",
+      "volume_ratio": 3.02,
+      "rsi14": 61.8,
+      "extension_pct": 4.74,
+      "score": 0.2898
+    },
+    {
+      "ticker": "VRSN",
+      "name": "Verisign",
+      "indices": "S&P 500",
+      "entry_price": 324.75,
+      "shares": 30.7929,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-30",
+      "volume_ratio": 2.29,
+      "rsi14": 55.1,
+      "extension_pct": 1.42,
+      "score": 0.2602
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Company (The)",
+      "indices": "S&P 500",
+      "entry_price": 131.7,
+      "shares": 75.9301,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-30",
+      "volume_ratio": 2.49,
+      "rsi14": 69.4,
+      "extension_pct": 3.51,
+      "score": 0.2527
+    },
+    {
+      "ticker": "MSI",
+      "name": "Motorola Solutions",
+      "indices": "S&P 500",
+      "entry_price": 549.02,
+      "shares": 18.2143,
+      "notional": 10000.0,
+      "breakout_date": "2026-11-30",
+      "volume_ratio": 2.19,
+      "rsi14": 61.7,
+      "extension_pct": 0.77,
+      "score": 0.2391
+    },
+    {
+      "ticker": "ELAN",
+      "name": "Elanco",
+      "indices": "S&P MidCap 400",
+      "entry_price": 28.11,
+      "shares": 355.7453,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-03",
+      "volume_ratio": 1.65,
+      "rsi14": 65.7,
+      "extension_pct": 4.73,
+      "score": 0.2311
+    },
+    {
+      "ticker": "CACI",
+      "name": "CACI International",
+      "indices": "S&P MidCap 400",
+      "entry_price": 722.9,
+      "shares": 13.8332,
+      "notional": 10000.0,
+      "breakout_date": "2026-12-03",
+      "volume_ratio": 1.87,
+      "rsi14": 69.2,
+      "extension_pct": 6.23,
+      "score": 0.2297
+    }
+  ],
+  "spy_entry": 705.2899780273438,
+  "vti_entry": 348.3800048828125,
+  "total_notional": 100000.0,
+  "hold_weeks": 52,
+  "status": "active",
+  "snapshots": [
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "BIIB": {
+          "current_price": 301.84,
+          "pnl_pct": -0.0,
+          "value": 10000.0
+        },
+        "SAIC": {
+          "current_price": 159.94,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "SN": {
+          "current_price": 241.23,
+          "pnl_pct": -0.0,
+          "value": 10000.0
+        },
+        "SLAB": {
+          "current_price": 224.76,
+          "pnl_pct": -0.0,
+          "value": 10000.0
+        },
+        "PANW": {
+          "current_price": 439.82,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "VRSN": {
+          "current_price": 324.75,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "DIS": {
+          "current_price": 131.7,
+          "pnl_pct": -0.0,
+          "value": 10000.0
+        },
+        "MSI": {
+          "current_price": 549.02,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "ELAN": {
+          "current_price": 28.11,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        },
+        "CACI": {
+          "current_price": 722.9,
+          "pnl_pct": 0.0,
+          "value": 10000.0
+        }
+      },
+      "portfolio_value": 100000.0,
+      "spy_value": 0.0,
+      "vti_value": 0.0,
+      "portfolio_return_pct": 0.0,
+      "alpha": 0.0
+    }
+  ],
+  "weeks_elapsed": -1
+}

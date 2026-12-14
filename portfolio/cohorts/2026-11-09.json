@@ -329,7 +329,47 @@
       "vti_value": -3.14,
       "portfolio_return_pct": 1.85,
       "alpha": 5.51
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "KDP": {
+          "current_price": 32.94,
+          "pnl_pct": -8.09,
+          "value": 9190.85
+        },
+        "EHC": {
+          "current_price": 132.02,
+          "pnl_pct": -2.86,
+          "value": 9714.5
+        },
+        "CART": {
+          "current_price": 56.6,
+          "pnl_pct": 0.27,
+          "value": 10026.57
+        },
+        "MEDP": {
+          "current_price": 600.01,
+          "pnl_pct": -7.98,
+          "value": 9202.47
+        },
+        "LH": {
+          "current_price": 377.94,
+          "pnl_pct": 4.58,
+          "value": 10457.95
+        },
+        "QLYS": {
+          "current_price": 232.44,
+          "pnl_pct": 3.71,
+          "value": 10371.23
+        }
+      },
+      "portfolio_value": 58963.57,
+      "spy_value": -6.67,
+      "vti_value": -6.24,
+      "portfolio_return_pct": -1.73,
+      "alpha": 4.94
     }
   ],
-  "weeks_elapsed": 4
+  "weeks_elapsed": 5
 }

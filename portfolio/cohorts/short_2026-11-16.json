@@ -175,7 +175,32 @@
       "vti_value": -0.56,
       "portfolio_return_pct": 4.28,
       "alpha": 5.26
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "LII": {
+          "current_price": 358.58,
+          "pnl_pct": -4.86,
+          "value": 9514.29
+        },
+        "ONTEX.BR": {
+          "current_price": 1.11,
+          "pnl_pct": 26.13,
+          "value": 12613.33
+        },
+        "APTV": {
+          "current_price": 36.34,
+          "pnl_pct": 7.86,
+          "value": 10786.0
+        }
+      },
+      "portfolio_value": 32913.62,
+      "spy_value": -4.08,
+      "vti_value": -3.74,
+      "portfolio_return_pct": 9.71,
+      "alpha": 13.79
     }
   ],
-  "weeks_elapsed": 3
+  "weeks_elapsed": 4
 }

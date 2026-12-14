@@ -275,7 +275,32 @@
       "vti_value": -5.77,
       "portfolio_return_pct": 0.21,
       "alpha": 6.69
+    },
+    {
+      "date": "2026-12-14",
+      "positions": {
+        "FICO": {
+          "current_price": 611.59,
+          "pnl_pct": 8.39,
+          "value": 10838.7
+        },
+        "GPK": {
+          "current_price": 10.85,
+          "pnl_pct": -29.94,
+          "value": 7005.99
+        },
+        "ONTEX.BR": {
+          "current_price": 1.11,
+          "pnl_pct": 41.38,
+          "value": 14137.57
+        }
+      },
+      "portfolio_value": 31982.25,
+      "spy_value": -9.41,
+      "vti_value": -8.79,
+      "portfolio_return_pct": 6.61,
+      "alpha": 16.02
     }
   ],
-  "weeks_elapsed": 7
+  "weeks_elapsed": 8
 }
